@@ -5,3 +5,4 @@
 ### Telegram Send Doc : https://pythonhosted.org/telegram-send/
 ### BOT father URL : https://www.geeksforgeeks.org/send-message-to-telegram-user-using-python/
 ### alerts : https://medium.com/@robertbracco1/how-to-write-a-telegram-bot-to-send-messages-with-python-bcdf45d0a580
+### group alerts : https://dev.to/rizkyrajitha/get-notifications-with-telegram-bot-537l
